@@ -30,7 +30,7 @@ async function main() {
       outdir: "pkg/dist-node",
       bundle: true,
       platform: "node",
-      target: "node20",
+      target: "node24",
       format: "esm",
       ...sharedOptions,
     }),
